@@ -1,0 +1,31 @@
+OUR HOME — FAMILY SPACE (VERSI 4)
+
+Ruang keluarga digital dengan tampilan sage green, ivory, dan sentuhan warna hangat.
+
+FITUR:
+- Papan Titipan: memo dan pengingat keluarga.
+- Misi Bareng: pembagian tugas rumah.
+- Mimpi Kita: target dan progres keluarga.
+- Album Cerita: foto dan catatan kenangan.
+- Surat Cinta: pesan antaranggota keluarga.
+- Kalender Ceria: catatan kegiatan.
+- Dompet Keluarga: pencatatan pemasukan/pengeluaran.
+- Ruang Tumbuh: aktivitas belajar anak.
+- Ruang Ibadah: catatan kebiasaan dan jadwal ibadah.
+- Bioskop Sakinah: tautan YouTube yang dapat ditampilkan langsung bila mendukung embed.
+- Terima Kasih Hari Ini: membiasakan apresiasi antaranggota keluarga.
+- Pohon Kebaikan: mencatat kebaikan kecil dan nilai yang dipelajari.
+- Jejak Keluarga: garis waktu peristiwa dan kenangan penting.
+- Backup dan pulihkan data melalui menu Lainnya.
+
+CARA MEMASANG:
+1. Ekstrak ZIP.
+2. Unggah seluruh isi folder ke layanan hosting HTTPS.
+3. Android: buka alamat situs di Chrome > menu > Install app / Add to Home screen.
+4. iPhone: buka alamat situs di Safari > Share > Add to Home Screen.
+
+CATATAN PENTING:
+- Data disimpan lokal pada browser/perangkat ini. Data belum otomatis sinkron antar-HP.
+- Buat backup berkala melalui menu Lainnya.
+- Jadwal ibadah tersimpan sebagai catatan, tetapi belum mengirim notifikasi terjadwal ketika aplikasi tertutup.
+- Video YouTube hanya dapat diputar langsung jika pemilik video mengizinkan pemutaran embed.
